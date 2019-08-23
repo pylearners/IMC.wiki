@@ -5,25 +5,25 @@ De acordo com Bertol, Dutra e Nohama (2013), o Índice de Massa Corporal (IMC) �
 
 Em Python, o código pode ser feito da seguinte maneira: 
 
-Solicitação de valores: 
+**Solicitação de valores:** 
 
-nome=str(input('qual é seu nome?')) 
-peso=float(input('qual é seu peso:')) 
-altura=float(input('qual é seu peso:')) 
+`nome=str(input('qual é seu nome?')) `
+`peso=float(input('qual é seu peso:')) `
+`altura=float(input('qual é seu peso:'))` 
 
-Cálculo do IMC de acordo com os valores fornecidos pelo usuário:
+**Cálculo do IMC de acordo com os valores fornecidos pelo usuário:**
  
-imc=(peso/(altura**2)) print("seu imc é:",imc) 
+`imc=(peso/(altura**2)) print("seu imc é:",imc) `
 
-Classificação do IMC: 
+**Classificação do IMC:** 
 
-print("muito abaixo do peso", imc<17) 
-print("abaixo do peso", imc >=17 and imc<=18.5) 
-print('peso dentro do normal',imc>18.5 and imc<=25) 
-print('acima do peso normal',imc>25 and imc<=30) 
-print('muito acima do peso', imc>30)
+`print("muito abaixo do peso", imc<17) `
+`print("abaixo do peso", imc >=17 and imc<=18.5) `
+`print('peso dentro do normal',imc>18.5 and imc<=25) `
+`print('acima do peso normal',imc>25 and imc<=30) `
+`print('muito acima do peso', imc>30)`
 
-example:
+**example:**
 
 qual é seu nome? Mari 
 qual é seu peso: 62 

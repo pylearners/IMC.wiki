@@ -1,4 +1,6 @@
 Welcome to the IMC wiki!
+
+
 De acordo com Bertol, Dutra e Nohama (2013), o Índice de Massa Corporal (IMC) é uma medida utilizada pela Organização Mundial de Saúde (OMS) como indicador da gordura corporal de um indivíduo. Este índice foi criado pelo cientista belga Lambert Adolphe Jacques Quételet no fim do século XIX. Trata-se de um método fácil e rápido para verificar se uma pessoa tem massa baixa, normal ou encontra-se na condição de sobrepeso, aplicando-se a fórmula: IMC = peso/altura^2. 
 
 Em Python, o código pode ser feito da seguinte maneira: 

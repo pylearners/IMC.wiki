@@ -30,11 +30,19 @@ Em Python, o código pode ser feito da seguinte maneira:
 **Example:**
 
 qual é seu nome? Mari 
+
 qual é seu peso: 62 
-qual é seu peso: 1.54 
-seu imc é: 26.14268848035082 
+
+qual é seu peso: 1.54
+ 
+seu imc é: 26.14268848035082
+ 
 muito abaixo do peso False 
+
 abaixo do peso False 
+
 peso dentro do normal False 
+
 acima do peso normal True 
+
 muito acima do peso False
